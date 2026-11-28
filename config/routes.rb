@@ -1,4 +1,19 @@
 Rails.application.routes.draw do
+  resources :consensus
+  get 'consensu/index'
+
+  get 'consensu/show'
+
+  get 'consensu/new'
+
+  get 'consensu/create'
+
+  get 'consensu/edit'
+
+  get 'consensu/update'
+
+  get 'consensu/destroy'
+
   resources :items
   resources :charts
   resources :profits

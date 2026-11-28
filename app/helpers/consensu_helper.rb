@@ -1,0 +1,2 @@
+module ConsensuHelper
+end

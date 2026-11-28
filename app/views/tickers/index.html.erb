@@ -11,6 +11,7 @@
       <th>Subsector</th>
       <th>Market</th>
       <th>Website</th>
+      <th>Id</th>      
       <th></th>
 
     </tr>
@@ -29,6 +30,7 @@
         <% else %>
           <td>Dummy</td>
         <% end %>
+        <td><%= ticker.id %></td>        
         <td><%= link_to 'Show', ticker %></br>
         <%= link_to 'Display', controller: :tickers, action: :display,
         id: ticker, target: "_new" %></br>

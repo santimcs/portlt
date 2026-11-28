@@ -1,0 +1,82 @@
+<%= form_with(model: consensu, local: true) do |form| %>
+  <% if consensu.errors.any? %>
+    <div id="error_explanation">
+      <h2><%= pluralize(consensu.errors.count, "error") %> prohibited this consensu from being saved:</h2>
+
+      <ul>
+      <% consensu.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="field">
+    <%= form.label :name %>
+    <%= form.text_field :name, id: :consensu_name %>
+  </div>
+
+  <div class="field">
+    <%= form.label :price %>
+    <%= form.text_field :price, id: :consensu_price %>
+  </div>
+
+  <div class="field">
+    <%= form.label :buy %>
+    <%= form.number_field :buy, id: :consensu_buy %>
+  </div>
+
+  <div class="field">
+    <%= form.label :hold %>
+    <%= form.number_field :hold, id: :consensu_hold %>
+  </div>
+
+  <div class="field">
+    <%= form.label :sell %>
+    <%= form.number_field :sell, id: :consensu_sell %>
+  </div>
+
+  <div class="field">
+    <%= form.label :eps_a %>
+    <%= form.text_field :eps_a, id: :consensu_eps_a %>
+  </div>
+
+  <div class="field">
+    <%= form.label :eps_b %>
+    <%= form.text_field :eps_b, id: :consensu_eps_b %>
+  </div>
+
+  <div class="field">
+    <%= form.label :pe %>
+    <%= form.text_field :pe, id: :consensu_pe %>
+  </div>
+
+  <div class="field">
+    <%= form.label :pbv %>
+    <%= form.text_field :pbv, id: :consensu_pbv %>
+  </div>
+
+  <div class="field">
+    <%= form.label :yield %>
+    <%= form.text_field :yield, id: :consensu_yield %>
+  </div>
+
+  <div class="field">
+    <%= form.label :target_price %>
+    <%= form.text_field :target_price, id: :consensu_target_price %>
+  </div>
+
+  <div class="field">
+    <%= form.label :status %>
+    <%= form.text_field :status, id: :consensu_status %>
+  </div>
+
+  <div class="field">
+    <%= form.label :ticker_id %>
+    <%= form.number_field :ticker_id, id: :consensu_ticker_id %>
+  </div>
+
+  <div class="actions">
+    <%= form.submit %>
+  </div>
+<% end %>

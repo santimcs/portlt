@@ -4,5 +4,5 @@
 jQuery ->  
         $('#list_epss').dataTable({
         pagingType: 'full_numbers', 
-        order: [[ 0, "desc"],[1,"asc"]]
+        order: [[2,"desc"],[ 3, "desc"],[1, "asc"]]
         })

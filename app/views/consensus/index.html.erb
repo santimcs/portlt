@@ -1,0 +1,51 @@
+<p id="notice"><%= notice %></p>
+
+<h1>Consensus</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Buy</th>
+      <th>Hold</th>
+      <th>Sell</th>
+      <th>Eps a</th>
+      <th>Eps b</th>
+      <th>Pe</th>
+      <th>Pbv</th>
+      <th>Yield</th>
+      <th>Target price</th>
+      <th>Status</th>
+      <th>Ticker</th>
+      <th colspan="3"></th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% @consensus.each do |consensu| %>
+      <tr>
+        <td><%= consensu.name %></td>
+        <td><%= consensu.price %></td>
+        <td><%= consensu.buy %></td>
+        <td><%= consensu.hold %></td>
+        <td><%= consensu.sell %></td>
+        <td><%= consensu.eps_a %></td>
+        <td><%= consensu.eps_b %></td>
+        <td><%= consensu.pe %></td>
+        <td><%= consensu.pbv %></td>
+        <td><%= consensu.yield %></td>
+        <td><%= consensu.target_price %></td>
+        <td><%= consensu.status %></td>
+        <td><%= consensu.ticker_id %></td>
+        <td><%= link_to 'Show', consensu %></td>
+        <td><%= link_to 'Edit', edit_consensu_path(consensu) %></td>
+        <td><%= link_to 'Destroy', consensu, method: :delete, data: { confirm: 'Are you sure?' } %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<br>
+
+<%= link_to 'New Consensu', new_consensu_path %>

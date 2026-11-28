@@ -121,37 +121,6 @@ ActiveRecord::Schema.define(version: 20200726134046) do
     t.index ["ticker_id"], name: "index_qt_profits_on_ticker_id"
   end
 
-  create_table "stocks", force: :cascade do |t|
-    t.string "name"
-    t.string "market"
-    t.decimal "price", precision: 6, scale: 2
-    t.decimal "max_price", precision: 6, scale: 2
-    t.decimal "min_price", precision: 6, scale: 2
-    t.decimal "pe"
-    t.decimal "pbv"
-    t.decimal "paid_up"
-    t.decimal "market_cap"
-    t.decimal "daily_volume"
-    t.decimal "beta"
-    t.integer "ticker_id"
-    t.datetime "created_at", null: false
-    t.datetime "updated_at", null: false
-    t.index ["name"], name: "index_stocks_on_name", unique: true
-    t.index ["ticker_id"], name: "index_stocks_on_ticker_id"
-  end
-
-  create_table "tickers", force: :cascade do |t|
-    t.string "name"
-    t.string "full_name"
-    t.string "sector"
-    t.string "subsector"
-    t.string "market"
-    t.string "website"
-    t.datetime "created_at", null: false
-    t.datetime "updated_at", null: false
-    t.index ["name"], name: "index_tickers_on_name", unique: true
-  end
-
   create_table "tmp_epss", force: :cascade do |t|
     t.string "name"
     t.integer "year"

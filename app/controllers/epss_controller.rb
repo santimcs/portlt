@@ -9,7 +9,7 @@ class EpssController < ApplicationController
 
   def list_epss
       # @epss = Eps.where("publish_date >= '2018-01-01'").order(publish_date: :desc)
-      @epss = Eps.where('publish_date >= "2018-10-01"').order(publish_date: :desc)
+      @epss = Eps.where('publish_date >= "2018-10-01"').order(year: :desc, quarter: :desc, name: :asc)
   #    @epss = Eps.where('publish_date >= "2018-06-30"').order(publish_date: :desc)
   end
 
